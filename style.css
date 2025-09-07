@@ -1,0 +1,31 @@
+.navbar{
+    color:rgb(58, 44, 207)
+}
+.card-img-top{
+    height:50px;
+    width:50px;
+}
+.card-title{
+    color:rgb(166, 109, 219);
+    font-weight: bold;
+    text-align: center;
+      margin-top: 0;
+      padding-top:0;
+    
+}
+.list-unstyled{
+    padding: 5px;
+    font-size: large;
+    text-align:center;
+}
+.card-body{
+    background-color: rgb(205, 229, 229);
+}
+.card{
+
+    border-color:rgb(229, 208, 211);
+    border-width: 1px;
+}
+.container{
+    
+}

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fynally.io</title>
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><i class="bi bi-chevron-double-left me-2"></i><span class="fw-bold fs-4 m-0">FYNALLY</span></a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="#" data-bs-toggle="modal" data-bs-target="#studentModal">Student</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#learnerModal">Learner</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#internModal">Intern</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#employeeModal">Employee</a>
+  </li>
+</ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images1.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images2.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images3.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images4.jpg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Cards -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <!-- Student Card -->
+      <div class="col-12 col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm">
+          <img src="Student.jpg" class="card-img-top m-0" alt="Student">
+          <div class="card-body">
+            <h3 class="card-title m-0 text-center">STUDENT</h3>
+            <ul class="list-unstyled">
+              <li>📘 Study Guides</li>
+              <li>📝 Career Planning</li>
+              <li>🎯 Academic Support</li>
+            </ul>
+            <div class="d-flex justify-content-end">
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#studentModal">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Learner Card -->
+      <div class="col-12 col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm">
+          <img src="learner.jpg" class="card-img-top" alt="Learner">
+          <div class="card-body">
+            <h3 class="card-title m-0 text-center">LEARNER</h3>
+            <ul class="list-unstyled">
+              <li>💻 Online Courses</li>
+              <li>📜 Certifications</li>
+              <li>📈 Skill Growth</li>
+            </ul>
+            <div class="d-flex justify-content-end">
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#learnerModal">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Intern Card -->
+      <div class="col-12 col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm">
+          <img src="intern.jpg" class="card-img-top" alt="Intern">
+          <div class="card-body">
+            <h3 class="card-title m-0 text-center">INTERN</h3>
+            <ul class="list-unstyled">
+              <li>🤝 Internship Matching</li>
+              <li>📂 Applications</li>
+              <li>📊 Experience Tracking</li>
+            </ul>
+            <div class="d-flex justify-content-end">
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#internModal">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee Card -->
+      <div class="col-12 col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm">
+          <img src="employee.jpg" class="card-img-top" alt="Employee">
+          <div class="card-body">
+            <h3 class="card-title m-0 text-center">EMPLOYEE</h3>
+            <ul class="list-unstyled">
+              <li>💼 Job Opportunities</li>
+              <li>📊 Career Growth</li>
+              <li>🌐 Networking</li>
+            </ul>
+            <div class="d-flex justify-content-end">
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#employeeModal">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modals -->
+  <!-- Student Modal -->
+  <div class="modal fade" id="studentModal" tabindex="-1" aria-labelledby="studentModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="studentModalLabel">Student Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          📘 Study Guides<br>
+          📝 Career Planning<br>
+          🎯 Academic Support<br>
+          ✅ Additional resources and guides for students to excel academically and plan careers.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Learner Modal -->
+  <div class="modal fade" id="learnerModal" tabindex="-1" aria-labelledby="learnerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="learnerModalLabel">Learner Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          💻 Online Courses<br>
+          📜 Certifications<br>
+          📈 Skill Growth<br>
+          ✅ Access to curated courses and certifications for skill development.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intern Modal -->
+  <div class="modal fade" id="internModal" tabindex="-1" aria-labelledby="internModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="internModalLabel">Intern Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          🤝 Internship Matching<br>
+          📂 Applications<br>
+          📊 Experience Tracking<br>
+          ✅ Tools to help interns find suitable internships and track progress.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Employee Modal -->
+  <div class="modal fade" id="employeeModal" tabindex="-1" aria-labelledby="employeeModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="employeeModalLabel">Employee Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          💼 Job Opportunities<br>
+          📊 Career Growth<br>
+          🌐 Networking<br>
+          ✅ Resources for employees to advance their career and network effectively.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Success & Partners Section -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">Our Success & Partners</h2>
+  <div class="row g-4 text-center">
+    <!-- Success Rate Card -->
+    <div class="col-6 col-md-3">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="card-title text-primary">95%</h3>
+          <p class="card-text">Student Success Rate</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="card-title text-success">90%</h3>
+          <p class="card-text">Internship Placement Rate</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="card-title text-warning">85%</h3>
+          <p class="card-text">Learner Skill Growth</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="card-title text-danger">80%</h3>
+          <p class="card-text">Employee Career Growth</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Partner Companies -->
+  <h3 class="text-center mt-5 mb-3">Our Partner Companies</h3>
+  <div class="row g-4 justify-content-center align-items-center">
+    <div class="col-6 col-md-2">
+      <img src="partner1.png" class="img-fluid" alt="Partner 1">
+    </div>
+    <div class="col-6 col-md-2">
+      <img src="partner2.png" class="img-fluid" alt="Partner 2">
+    </div>
+    <div class="col-6 col-md-2">
+      <img src="partner3.png" class="img-fluid" alt="Partner 3">
+    </div>
+    <div class="col-6 col-md-2">
+      <img src="partner4.png" class="img-fluid" alt="Partner 4">
+    </div>
+  </div>
+</div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
